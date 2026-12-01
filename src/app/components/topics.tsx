@@ -87,9 +87,30 @@ import Link from "next/link";
     icon: <Zap className="w-5 h-5" />,
     link: '/TEstres/page01'
   },
-    { id: '10', type: 'locked' , link:null},
-    { id: '11', type: 'locked',  link:null},
-    { id: '12', type: 'locked' , link:null},
+    {
+      id: '10',
+      title: 'Técnicas de afrontamiento',
+      type: 'completed',
+      color: 'bg-gradient-to-b from-violet-400 via-purple-500 to-fuchsia-600 text-white rounded-3xl shadow-[0_10px_25px_rgba(139,92,246,0.4),inset_0_2px_4px_rgba(255,255,255,0.4),inset_0_-4px_6px_rgba(0,0,0,0.2)] border-b-8 border-fuchsia-800',
+      icon: <Zap className="w-5 h-5" />,
+      link: '/TAfrontamiento/page01'
+    },
+    {
+      id: '11',
+      title: 'Adaptabilidad',
+      type: 'completed',
+      color: 'bg-gradient-to-b from-teal-400 via-emerald-500 to-green-600 text-white rounded-3xl shadow-[0_10px_25px_rgba(16,185,129,0.4),inset_0_2px_4px_rgba(255,255,255,0.4),inset_0_-4px_6px_rgba(0,0,0,0.2)] border-b-8 border-emerald-800',
+      icon: <Feather className="w-5 h-5" />,
+      link: '/Adaptabilidad/page01'
+    },
+    {
+      id: '12',
+      title: 'Gestión del tiempo',
+      type: 'completed',
+      color: 'bg-gradient-to-b from-sky-400 via-blue-500 to-indigo-600 text-white rounded-3xl shadow-[0_10px_25px_rgba(59,130,246,0.4),inset_0_2px_4px_rgba(255,255,255,0.4),inset_0_-4px_6px_rgba(0,0,0,0.2)] border-b-8 border-indigo-800',
+      icon: <Sun className="w-5 h-5" />,
+      link: '/GestionProyectos/page01'
+    },
     { id: '13', type: 'locked' , link:null},
     { id: '14', type: 'locked' , link:null},
   ];
