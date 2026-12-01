@@ -11,23 +11,23 @@ export default function AdaptabilidadPage04() {
   const preguntas = [
     {
       id: 1,
-      titulo: '¿Qué puedo aprender de esta sorpresa?',
+      titulo: 'Incertidumbre situacional: cambios en el entorno',
       descripcion:
-        'En vez de pensar "¿Por qué a mí?", cambiamos la pregunta para hallar un tesoro escondido.',
+        'Aparece ante eventos inesperados o cambios repentinos en el estudio, el trabajo o las relaciones.',
       badgeColor: 'bg-amber-100 text-amber-800 border-amber-200',
     },
     {
       id: 2,
-      titulo: '¿Qué cosas geniales y nuevas puedo probar?',
+      titulo: 'Tolerancia a la incertidumbre',
       descripcion:
-        'Un sabor de comida distinto, una mesa nueva, o juegos divertidos en otro rincón del aula.',
+        'Capacidad de afrontar situaciones ambiguas o impredecibles aceptando que no todas las variables se controlan.',
       badgeColor: 'bg-emerald-100 text-emerald-800 border-emerald-200',
     },
     {
       id: 3,
-      titulo: '¿A quién puedo invitar a descubrir esto conmigo?',
+      titulo: 'Percepción de control',
       descripcion:
-        'Buscar apoyo de amigos o de la maestra para compartir la emoción del descubrimiento.',
+        'Sensación de poder influir en los resultados organizando acciones y planificando respuestas para bajar el estrés.',
       badgeColor: 'bg-indigo-100 text-indigo-800 border-indigo-200',
     },
   ];
@@ -58,11 +58,11 @@ export default function AdaptabilidadPage04() {
 
         <div className="mb-6">
           <h1 className="text-2xl sm:text-3xl font-black text-slate-800 tracking-tight mb-1">
-            11. Adaptabilidad frente a la incertidumbre —{' '}
-            <span className="text-[#4f46e5]">3. El Mapa de Curiosidad</span>
+            12. Adaptabilidad frente a la incertidumbre —{' '}
+            <span className="text-[#4f46e5]">3. Tolerancia y Percepción de Control</span>
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-3xl leading-relaxed">
-            Cuando no sabemos qué va a pasar, la incertidumbre puede asustar un poco. Pero si nos ponemos las gafas de la curiosidad, ¡todo se convierte en una emocionante aventura!
+            Cuando no hay información clara o falta control sobre lo que pasará, aparece el estrés. Fortalecer la tolerancia a la incertidumbre y la percepción de control ayuda a mantener el equilibrio.
           </p>
         </div>
 
@@ -72,33 +72,33 @@ export default function AdaptabilidadPage04() {
               <div className="w-full h-52 rounded-2xl bg-gradient-to-br from-purple-100 via-emerald-50 to-amber-100 border border-purple-200/70 mb-4 relative overflow-hidden flex flex-col items-center justify-between p-3 shadow-inner">
                 <div className="w-full flex items-center justify-between gap-2">
                   <span className="bg-white/95 text-slate-600 text-[9px] font-bold px-2.5 py-0.5 rounded-full shadow-2xs border border-slate-200/60">
-                    11. Adaptabilidad — 3. El Mapa de Curiosidad
+                    12. Adaptabilidad — Tolerancia y Control
                   </span>
                   <span className="bg-emerald-50 text-emerald-700 text-[9px] font-extrabold px-2.5 py-0.5 rounded-full shadow-2xs border border-emerald-200">
-                    🗺️ El Territorio de lo Nuevo
+                    🧭 Equilibrio ante el Cambio
                   </span>
                 </div>
 
                 <div className="flex items-center gap-3 text-4xl">
-                  <span>🌲</span>
-                  <span>🗺️</span>
-                  <span>🧒</span>
+                  <span>🌦️</span>
+                  <span>🧭</span>
+                  <span>🎯</span>
                   <span>✨</span>
                 </div>
 
                 <div className="w-full flex justify-end">
                   <span className="bg-amber-300/95 text-amber-950 text-[9px] font-black px-3 py-1 rounded-full shadow-2xs border border-amber-400">
-                    🔍 ¡Modo Detective Activado!
+                    🔍 ¡Percepción de Control Activa!
                   </span>
                 </div>
               </div>
 
               <div className="mb-3">
                 <h3 className="font-black text-sm text-slate-800 flex items-center gap-1.5 mb-0.5">
-                  <span>🗺️</span> Las 3 Preguntas del Explorador Curioso
+                  <span>🧭</span> Claves para Afrontar la Incertidumbre
                 </h3>
                 <p className="text-[11px] text-slate-500 font-medium leading-snug">
-                  Antes de preocuparte cuando algo cambia, saca tu lupa mental y hazte estas tres preguntas mágicas:
+                  Revisa cómo influye el cambio y qué fortalece tu respuesta ante lo impredecible:
                 </p>
               </div>
 
@@ -139,11 +139,11 @@ export default function AdaptabilidadPage04() {
               onClick={() => setMapaDesplegado(!mapaDesplegado)}
               className="w-full bg-gradient-to-r from-[#fbbf24] to-[#f59e0b] hover:from-[#f59e0b] hover:to-[#d97706] text-slate-900 font-extrabold text-xs py-3 rounded-2xl shadow-2xs transition flex items-center justify-center gap-2 cursor-pointer"
             >
-              <span>🗺️</span>
+              <span>🧭</span>
               <span>
                 {mapaDesplegado
-                  ? '¡Mapa de la Curiosidad Desplegado!'
-                  : '¡Desplegar Mi Mapa de la Curiosidad!'}
+                  ? '¡Tolerancia y Percepción de Control Activadas!'
+                  : '¡Activar Tolerancia y Percepción de Control!'}
               </span>
               <span>🔍</span>
             </button>
@@ -160,7 +160,7 @@ export default function AdaptabilidadPage04() {
                     DESAFÍO PRÁCTICO
                   </span>
                   <h3 className="font-black text-sm text-slate-800">
-                    Misión del Primer Día: Cambio de Asiento
+                    Misión ante lo Incierto: Nuevas Herramientas y Funciones
                   </h3>
                 </div>
               </div>
@@ -174,7 +174,7 @@ export default function AdaptabilidadPage04() {
                 <span>📋</span> La Situación:
               </span>
               <p className="text-xs sm:text-sm font-bold text-slate-700 leading-relaxed">
-                &quot;La maestra te cambió de sitio y hoy te sientas al lado de un compañero nuevo que casi no habla. ¿Cómo miras esta situación con curiosidad?&quot;
+                &quot;Se anuncian cambios importantes en la dinámica de estudio o trabajo, con nuevas herramientas y funciones en poco tiempo. ¿Cómo manejas la incertidumbre?&quot;
               </p>
             </div>
 
@@ -192,10 +192,10 @@ export default function AdaptabilidadPage04() {
                 </span>
                 <div>
                   <p className="text-xs font-extrabold text-slate-800">
-                    Mirar al suelo y cruzarse de brazos todo el día.
+                    Asumir que no podré aprender lo nuevo y evitar organizarme.
                   </p>
                   <p className="text-[10px] text-slate-500 font-medium">
-                    Cierras tu mapa y te quedas con el enojo.
+                    Aumenta la inseguridad y la sensación de falta de control.
                   </p>
                 </div>
               </div>
@@ -213,13 +213,13 @@ export default function AdaptabilidadPage04() {
                 </span>
                 <div>
                   <span className="inline-block bg-emerald-200 text-emerald-950 text-[9px] font-black px-2 py-0.5 rounded-full mb-1">
-                    ¡Actitud Curiosa y Valiente!
+                    ¡Tolerancia y Control Activos!
                   </span>
                   <p className="text-xs font-black text-slate-800 leading-snug mb-1">
-                    Sonreír, decirle &quot;¡Hola, me llamo Lucas!&quot; y preguntarle cuál es su dinosaurio o dibujo animado favorito.
+                    Aceptar que no todo se puede controlar de entrada, identificar qué sí puedo organizar y planificar pasos de práctica para aprender lo nuevo.
                   </p>
                   <p className="text-[11px] font-extrabold text-emerald-700">
-                    ¡Usas tus gafas mágicas para descubrir a un posible nuevo mejor amigo!
+                    ¡Organizar acciones y tolerar la incertidumbre reduce el impacto del estrés!
                   </p>
                 </div>
               </div>
@@ -237,10 +237,10 @@ export default function AdaptabilidadPage04() {
                 </span>
                 <div>
                   <p className="text-xs font-extrabold text-slate-800">
-                    Pedir a gritos que me regresen a mi sitio de siempre.
+                    Reaccionar con tensión constante por no tener certeza inmediata de todo.
                   </p>
                   <p className="text-[10px] text-slate-500 font-medium">
-                    El miedo toma el timón y perdemos la oportunidad de jugar.
+                    La falta de tolerancia a lo ambiguo eleva el estrés.
                   </p>
                 </div>
               </div>
@@ -256,7 +256,7 @@ export default function AdaptabilidadPage04() {
                     Insignia Obtenida
                   </span>
                   <p className="text-xs font-black text-slate-800">
-                    Gran Explorador de Sorpresas
+                    Gestor de la Incertidumbre
                   </p>
                   <p className="text-[10px] font-bold text-amber-900">
                     (+25 Resili-Puntos)
@@ -283,7 +283,7 @@ export default function AdaptabilidadPage04() {
                     </span>
                   </div>
                   <p className="text-xs font-bold text-slate-700 italic leading-snug">
-                    &quot;La curiosidad es la llave mágica que convierte el miedo en diversión.&quot;
+                    &quot;Organizar acciones y aceptar lo que no depende de ti fortalece tu percepción de control.&quot;
                   </p>
                 </div>
               </div>

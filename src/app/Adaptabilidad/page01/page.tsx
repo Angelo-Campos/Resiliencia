@@ -12,68 +12,68 @@ export default function AdaptabilidadPage01() {
       id: 1,
       badge: 'Paso 1',
       badgeEstilo: 'bg-emerald-100 text-emerald-800',
-      iconoTop: '🌱',
-      etiquetaImg: '🍃 Respiro hondo',
-      titulo: '1. El Bambú Flexible',
-      subtitulo: 'Ser flexibles como el bambú',
+      iconoTop: '⚡',
+      etiquetaImg: '🌪️ Cambios y dudas',
+      titulo: '1. Cambio e Incertidumbre',
+      subtitulo: 'Cuando lo inesperado genera estrés',
       descripcion:
-        'El viento fuerte dobla al bambú pero no lo rompe. Si algo cambia, respiro y busco una nueva postura.',
+        'Si algo cambia de golpe o no sabemos qué pasará, podemos sentir dudas o nervios. Notar qué nos inquieta es el primer paso.',
       botonEstilo: 'bg-emerald-500 hover:bg-emerald-600 text-white',
       bordeActivo: 'border-emerald-400 ring-2 ring-emerald-200',
       fondoImg: 'from-emerald-100 via-teal-50 to-lime-100',
-      emojiEscena: '🎋',
+      emojiEscena: '🌦️',
     },
     {
       id: 2,
       badge: 'Paso 2',
       badgeEstilo: 'bg-amber-100 text-amber-800',
       iconoTop: '💡',
-      etiquetaImg: '✨ ¡Nueva idea!',
-      titulo: '2. El Plan B con Sonrisa',
-      subtitulo: 'Cuando no sale como planeamos',
+      etiquetaImg: '✨ Pensar distinto',
+      titulo: '2. Cambiar el Pensamiento',
+      subtitulo: 'Reestructuración cognitiva y flexibilidad',
       descripcion:
-        'Si la lluvia arruina el parque, ¡inventamos un fuerte de mantas en la sala! Siempre hay otra aventura.',
+        'En vez de pensar «no podré», buscamos ideas más realistas y cambiamos el plan si hace falta para resolver lo que toca.',
       botonEstilo: 'bg-amber-500 hover:bg-amber-600 text-white',
       bordeActivo: 'border-amber-400 ring-2 ring-amber-200',
       fondoImg: 'from-amber-100 via-yellow-50 to-orange-100',
-      emojiEscena: '⛺',
+      emojiEscena: '🧩',
     },
     {
       id: 3,
       badge: 'Paso 3',
       badgeEstilo: 'bg-purple-100 text-purple-800',
-      iconoTop: '🔍',
-      etiquetaImg: '🧭 ¿Qué habrá aquí?',
-      titulo: '3. El Mapa de Curiosidad',
-      subtitulo: 'Explorar lo nuevo sin miedo',
+      iconoTop: '🌬️',
+      etiquetaImg: '🌿 Calma y acción',
+      titulo: '3. Calma y Soluciones',
+      subtitulo: 'Regulación emocional y soluciones',
       descripcion:
-        'Una nueva escuela, comida o amigo es un misterio divertido por descubrir como un verdadero explorador.',
+        'Respirar despacio y cuidar lo que sentimos nos ayuda a pensar con claridad y buscar salidas prácticas frente al reto.',
       botonEstilo: 'bg-[#6d28d9] hover:bg-[#5b21b6] text-white',
       bordeActivo: 'border-purple-400 ring-2 ring-purple-200',
       fondoImg: 'from-purple-100 via-indigo-50 to-sky-100',
-      emojiEscena: '🗺️',
+      emojiEscena: '🧭',
     },
     {
       id: 4,
       badge: 'Paso 4',
       badgeEstilo: 'bg-indigo-100 text-indigo-800',
-      iconoTop: '⛵',
-      etiquetaImg: '🌊 Calma en el pecho',
-      titulo: '4. Soltar y Fluir',
-      subtitulo: 'Aceptar lo que no controlamos',
+      iconoTop: '🌱',
+      etiquetaImg: '🚀 Aprender y crecer',
+      titulo: '4. Fuerza para Crecer',
+      subtitulo: 'Adaptabilidad y resiliencia',
       descripcion:
-        'Hay cosas que no podemos cambiar (como el clima). En vez de enojarnos, cuidamos nuestra alegría.',
+        'Adaptarnos nos ayuda a aprender de cada experiencia, tolerar mejor la incertidumbre y seguir adelante con confianza.',
       botonEstilo: 'bg-[#4f46e5] hover:bg-[#4338ca] text-white',
       bordeActivo: 'border-indigo-400 ring-2 ring-indigo-200',
       fondoImg: 'from-sky-100 via-cyan-50 to-emerald-100',
-      emojiEscena: '🛶',
+      emojiEscena: '🌱',
     },
   ];
 
   const opcionesReto = [
-    { id: 'dibujar', label: '🎨 Dibujar un arcoíris', icono: '🎨' },
-    { id: 'cocinar', label: '👩‍🍳 Ayudar a cocinar', icono: '👩‍🍳' },
-    { id: 'campamento', label: '⛺ Campamento con sábanas', icono: '⛺' },
+    { id: 'respirar', label: '🌬️ Respirar y calmarme', icono: '🌬️' },
+    { id: 'nuevo_plan', label: '🧩 Armar otro plan', icono: '🧩' },
+    { id: 'pedir_ayuda', label: '🤝 Pedir apoyo y probar', icono: '🤝' },
   ];
 
   return (
@@ -106,10 +106,10 @@ export default function AdaptabilidadPage01() {
               <span>🟡</span> APRENDER A ADAPTARSE
             </span>
             <h1 className="text-2xl sm:text-3xl font-black text-slate-800 tracking-tight mb-1">
-              11. Adaptabilidad frente a la incertidumbre
+              12. Adaptabilidad frente a la incertidumbre
             </h1>
             <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-3xl leading-relaxed">
-              Aprende a navegar las sorpresas y los cambios con curiosidad, flexibilidad y una gran sonrisa.
+              Aprende cómo los cambios y lo inesperado pueden generar estrés y qué estrategias ayudan a adaptarse y fortalecer la resiliencia.
             </p>
           </div>
 
@@ -137,10 +137,10 @@ export default function AdaptabilidadPage01() {
                 ¡Mensaje secreto de hoy!
               </span>
               <p className="text-sm sm:text-base font-black text-slate-800 leading-snug mb-1">
-                &quot;Las cosas a veces cambian de repente. ¡Adaptarse es como bailar con el viento sin perder el equilibrio!&quot;
+                &quot;Cuando algo cambia o no está claro, sentir dudas es normal; adaptarnos nos ayuda a avanzar con calma y aprender.&quot;
               </p>
               <p className="text-xs text-slate-600 font-medium">
-                Cuando sople un viento fuerte o ocurra algo inesperado, no te preocupes: tenemos cuatro superpoderes para divertirnos explorando.
+                Los cambios y la falta de certeza pueden generar tensión, pero podemos ajustar nuestros pensamientos, conductas y emociones para seguir creciendo.
               </p>
             </div>
           </div>
@@ -235,7 +235,7 @@ export default function AdaptabilidadPage01() {
                 MICRO-RETO DEL DÍA
               </span>
               <h3 className="text-xs sm:text-sm font-black text-slate-800 mb-0.5">
-                ¿Qué harías tú si hoy llueve y no puedes salir a jugar?
+                ¿Qué haces cuando cambia un plan o una tarea sale distinta a lo esperado?
               </h3>
               <p className="text-[11px] text-slate-500 font-medium">
                 Toca tu respuesta favorita para ganar 10 estrellas extra:

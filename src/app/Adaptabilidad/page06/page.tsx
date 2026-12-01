@@ -7,19 +7,19 @@ export default function AdaptabilidadPage06() {
   const superpoderes = [
     {
       id: '01',
-      titulo: 'Bambú Flexible',
+      titulo: 'Cambio e Incertidumbre',
       descripcion:
-        'Aprendo a mecerme con suavidad ante los imprevistos respirando hondo sin romperme.',
-      icono: '🎋',
+        'Reconozco cuándo lo inesperado genera estrés y ajusto mi respuesta con calma.',
+      icono: '🌦️',
       badgeEstilo: 'bg-cyan-100 text-cyan-800',
       bordeTarjeta: 'border-cyan-200/80',
       iconoFondo: 'bg-emerald-100 text-emerald-700',
     },
     {
       id: '02',
-      titulo: 'Plan B con Sonrisa',
+      titulo: 'Estrategias de Adaptación',
       descripcion:
-        'Invento caminos nuevos y divertidos cuando el primer plan no se puede realizar.',
+        'Aplico reestructuración cognitiva, flexibilidad conductual, regulación emocional y soluciones.',
       icono: '💡',
       badgeEstilo: 'bg-amber-100 text-amber-800',
       bordeTarjeta: 'border-amber-200/80',
@@ -27,20 +27,20 @@ export default function AdaptabilidadPage06() {
     },
     {
       id: '03',
-      titulo: 'Mapa de Curiosidad',
+      titulo: 'Tolerancia y Control',
       descripcion:
-        'Miro las sorpresas y lo desconocido como misterios emocionantes para descubrir.',
-      icono: '🗺️',
+        'Afronto lo ambiguo con mayor tolerancia y organizo acciones en lo que sí depende de mí.',
+      icono: '🧭',
       badgeEstilo: 'bg-purple-100 text-purple-800',
       bordeTarjeta: 'border-purple-200/80',
       iconoFondo: 'bg-purple-100 text-purple-700',
     },
     {
       id: '04',
-      titulo: 'Soltar y Fluir',
+      titulo: 'Control y Resiliencia',
       descripcion:
-        'Acepto con paz lo que no está en mis manos y cuido mi alegría interior.',
-      icono: '⛵',
+        'Fortalezco mi resiliencia mediante mentalidad de crecimiento y aprendizaje experiencial.',
+      icono: '🌱',
       badgeEstilo: 'bg-indigo-100 text-indigo-800',
       bordeTarjeta: 'border-indigo-200/80',
       iconoFondo: 'bg-teal-100 text-teal-700',
@@ -84,7 +84,7 @@ export default function AdaptabilidadPage06() {
 
         <div className="flex flex-col items-center text-center my-1 relative">
           <div className="text-xs font-extrabold text-amber-800 bg-amber-100/90 px-4 py-1.5 rounded-full mb-5 shadow-2xs">
-            🧠 ¡Cerebrito celebra tu asombrosa flexibilidad y sonrisa ante el cambio!
+            🧠 ¡Cerebrito celebra tu adaptabilidad frente a la incertidumbre!
           </div>
 
           <div className="relative flex flex-col items-center mb-4">
@@ -96,7 +96,7 @@ export default function AdaptabilidadPage06() {
             <div className="w-40 h-40 sm:w-44 sm:h-44 rounded-full bg-gradient-to-b from-amber-300 via-amber-400 to-amber-500 p-2 shadow-lg z-10 flex items-center justify-center border-2 border-dashed border-amber-200">
               <div className="w-full h-full rounded-full bg-amber-50 border-4 border-amber-300 flex flex-col items-center justify-center p-2 relative">
                 <div className="w-14 h-14 rounded-full bg-emerald-100 border-2 border-amber-400 flex items-center justify-center text-2xl shadow-2xs">
-                  🍃
+                  🌱
                 </div>
                 <div className="mt-2 bg-white px-2.5 py-0.5 rounded-full border border-amber-200 flex items-center gap-1 shadow-2xs">
                   <span className="text-[8px] text-amber-500">●</span>
@@ -109,12 +109,12 @@ export default function AdaptabilidadPage06() {
             </div>
 
             <span className="bg-[#dc2626] text-white text-[10px] font-black px-4 py-1 rounded-full uppercase tracking-wider mt-3 shadow-2xs">
-              ★ TEMA 11 • OFICIAL ★
+              ★ TEMA 12 • OFICIAL ★
             </span>
           </div>
 
           <div className="inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-800 border border-emerald-200 font-extrabold text-xs px-4 py-1.5 rounded-full mb-4 shadow-2xs">
-            <span>✓</span> GUARDIÁN DE LA FLEXIBILIDAD
+            <span>✓</span> GUARDIÁN DE LA ADAPTABILIDAD
           </div>
 
           <span className="text-amber-400 text-lg mb-1">👑</span>
@@ -124,20 +124,20 @@ export default function AdaptabilidadPage06() {
           <span className="text-amber-400 text-base mb-2">👑</span>
 
           <h2 className="text-base sm:text-lg font-extrabold text-[#6d28d9] mb-3">
-            Has desbloqueado la Medalla: &quot;Guardián de la Flexibilidad&quot;
+            Has desbloqueado la Medalla: &quot;Guardián de la Adaptabilidad&quot;
           </h2>
 
           <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-2xl leading-relaxed mb-8">
-            ¡Eres como el bambú que baila con el viento y nunca se quiebra! Ahora sabes mirar los cambios con ojos curiosos, inventar un Plan B genial cuando algo no sale como esperabas y dejar fluir como un barquito de papel lo que no puedes cambiar.
+            Recorriste las 4 estaciones del tema: cambio e incertidumbre, estrategias de adaptación, tolerancia y percepción de control, y control y resiliencia. Ahora sabes responder a lo inesperado regulando tus emociones, ajustando ideas y conductas, organizando lo que depende de ti y aprendiendo de cada experiencia.
           </p>
 
           <div className="w-full mb-8 text-left">
             <div className="flex items-center justify-between mb-3 px-1">
               <h3 className="text-xs sm:text-sm font-black text-slate-800 flex items-center gap-1.5">
-                <span>🏆</span> Tus 4 Superpoderes de Adaptabilidad
+                <span>🏆</span> Repaso de las 4 Secciones del Tema
               </h3>
               <span className="bg-emerald-100 text-emerald-800 text-[10px] font-black px-3 py-0.5 rounded-full">
-                4 de 4 Activos
+                4 de 4 Completadas
               </span>
             </div>
 
@@ -157,7 +157,7 @@ export default function AdaptabilidadPage06() {
                       <span
                         className={`text-[10px] font-black px-2.5 py-0.5 rounded-full ${poder.badgeEstilo}`}
                       >
-                        PODER {poder.id}
+                        PASO {poder.id}
                       </span>
                     </div>
 
@@ -192,7 +192,7 @@ export default function AdaptabilidadPage06() {
                 type="button"
                 className="bg-[#ede4fc] hover:bg-[#e2d5fc] text-[#4f46e5] font-extrabold text-sm px-7 py-3.5 rounded-full shadow-2xs transition flex items-center gap-2 cursor-pointer"
               >
-                <span>🔄</span> Repasar Tema 07
+                <span>🔄</span> Repasar Tema 12
               </button>
             </Link>
           </div>

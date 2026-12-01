@@ -8,19 +8,19 @@ export default function AdaptabilidadPage05() {
   const [opcionMision, setOpcionMision] = useState<string | null>('B');
 
   const siEstaEnMisManos = [
-    'Cómo respondo y elijo hablar',
-    'Mi amabilidad con los demás',
-    'Respirar profundo cuando me asombro',
-    'Inventar juegos nuevos y divertidos',
-    'Pedir un abrazo cuando lo necesito',
+    'La respuesta que elijo dar ante el cambio',
+    'Ajustar mis pensamientos y plan de acción',
+    'Regular mis emociones con pausas o respiración',
+    'Buscar soluciones prácticas y pedir apoyo',
+    'Aprender de la experiencia para fortalecerme',
   ];
 
   const noEstaEnMisManos = [
-    'El clima (la lluvia, el viento, el sol)',
-    'Si un juguete viejito se desgasta',
-    'Los cambios de horario de los adultos',
-    'Lo que piensan o sienten otros niños',
-    'Los imprevistos en el camino',
+    'Los cambios repentinos del entorno o el clima',
+    'La falta de certeza total sobre el futuro',
+    'Las decisiones o reacciones de otras personas',
+    'Los imprevistos o modificaciones de horario',
+    'Controlar cada variable de lo que ocurre',
   ];
 
   return (
@@ -49,11 +49,11 @@ export default function AdaptabilidadPage05() {
 
         <div className="mb-6">
           <h1 className="text-2xl sm:text-3xl font-black text-slate-800 tracking-tight mb-1">
-            11. Adaptabilidad frente a la incertidumbre —{' '}
-            <span className="text-[#4f46e5]">4. Soltar y Fluir</span>
+            12. Adaptabilidad frente a la incertidumbre —{' '}
+            <span className="text-[#4f46e5]">4. Control y Resiliencia</span>
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-3xl leading-relaxed">
-            Hay cosas que están en nuestras manos (nuestra actitud, nuestras palabras, nuestra sonrisa) y cosas que no podemos cambiar (el clima, las reglas de los adultos, las sorpresas). ¡Aprende a soltar como un barquito de papel!
+            Reconocer lo que podemos organizar frente a lo que no depende de nosotros fortalece la percepción de control y conecta la adaptabilidad con la resiliencia y el aprendizaje experiencial.
           </p>
         </div>
 
@@ -63,32 +63,32 @@ export default function AdaptabilidadPage05() {
               <div>
                 <div className="flex items-center justify-between mb-3">
                   <div className="flex items-center gap-2">
-                    <span className="text-sm text-sky-600">〰️</span>
-                    <h3 className="font-black text-sm text-slate-800">El Río de la Serenidad</h3>
+                    <span className="text-sm text-sky-600">🌱</span>
+                    <h3 className="font-black text-sm text-slate-800">Adaptabilidad y Resiliencia</h3>
                   </div>
                   <span className="text-[10px] font-bold text-slate-400">
-                    Toca para respirar hondo
+                    Toca para activar el avance
                   </span>
                 </div>
 
                 <div className="w-full h-48 rounded-2xl bg-gradient-to-br from-emerald-100 via-sky-100 to-teal-200 border border-sky-200/80 mb-4 relative overflow-hidden flex flex-col items-center justify-center p-4 shadow-inner">
                   <div className="w-full flex justify-end mb-1">
                     <span className="bg-white/90 text-slate-700 text-[9px] font-bold px-2.5 py-0.5 rounded-full shadow-2xs border border-slate-200/60">
-                      🌊 El río siempre sigue su camino
+                      🌱 Mentalidad de crecimiento y aprendizaje experiencial
                     </span>
                   </div>
 
                   <div className="flex items-center gap-4 text-4xl my-2">
                     <span>🌿</span>
                     <span className={barquitoFluyendo ? 'translate-x-4 transition-transform duration-500' : ''}>
-                      ⛵
+                      🧭
                     </span>
-                    <span>🏞️</span>
+                    <span>🏔️</span>
                   </div>
 
                   <div className="w-full flex justify-start mt-1">
                     <span className="bg-[#6366f1] text-white text-[10px] font-extrabold px-3 py-1 rounded-full shadow-2xs">
-                      ¡Aquí voy!
+                      ¡Avanzar y aprender!
                     </span>
                   </div>
                 </div>
@@ -99,11 +99,11 @@ export default function AdaptabilidadPage05() {
                 onClick={() => setBarquitoFluyendo(!barquitoFluyendo)}
                 className="w-full bg-gradient-to-r from-[#6366f1] to-[#7c3aed] hover:from-[#4f46e5] hover:to-[#6d28d9] text-white font-extrabold text-xs py-3 rounded-2xl shadow-2xs transition flex items-center justify-center gap-2 cursor-pointer"
               >
-                <span>〰️</span>
+                <span>🌱</span>
                 <span>
                   {barquitoFluyendo
-                    ? '¡Tu Barquito de Calma Está Fluyendo!'
-                    : '¡Dejar Fluir Mi Barquito de Calma en el Río!'}
+                    ? '¡Mentalidad de Crecimiento Activada!'
+                    : '¡Activar Aprendizaje Experiencial y Control!'}
                 </span>
                 <span>✦</span>
               </button>
@@ -114,7 +114,7 @@ export default function AdaptabilidadPage05() {
                 <span className="w-5 h-5 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center text-xs font-black">
                   ◎
                 </span>
-                <h3 className="font-black text-sm text-slate-800">El Círculo Mágico de Control</h3>
+                <h3 className="font-black text-sm text-slate-800">Percepción de Control ante el Cambio</h3>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -123,7 +123,7 @@ export default function AdaptabilidadPage05() {
                     <span className="w-4 h-4 rounded-full bg-emerald-500 text-white text-[9px] flex items-center justify-center">
                       ✓
                     </span>
-                    Lo que SÍ está en mis manos
+                    Lo que SÍ puedo organizar y elegir
                   </h4>
                   <ul className="flex flex-col gap-2">
                     {siEstaEnMisManos.map((item, idx) => (
@@ -138,7 +138,7 @@ export default function AdaptabilidadPage05() {
                 <div className="bg-purple-50/60 border border-purple-200/80 rounded-2xl p-3.5">
                   <h4 className="text-xs font-black text-[#4f46e5] flex items-center gap-1.5 mb-2.5">
                     <span className="text-sm">🌬️</span>
-                    <span>Lo que NO está en mis manos y suelto</span>
+                    <span>Lo que NO controlo y acepto</span>
                   </h4>
                   <ul className="flex flex-col gap-2">
                     {noEstaEnMisManos.map((item, idx) => (
@@ -163,7 +163,7 @@ export default function AdaptabilidadPage05() {
                   MISIÓN DE DECISIÓN
                 </span>
                 <h3 className="font-black text-sm text-slate-800">
-                  El Día Nublado en la Playa
+                  El Cambio Repentino de Plan
                 </h3>
               </div>
             </div>
@@ -171,7 +171,7 @@ export default function AdaptabilidadPage05() {
             <div className="bg-[#f4f1fc] border border-[#e3dbf7] rounded-2xl p-3.5 flex items-start gap-2.5">
               <span className="text-sm text-[#4f46e5] flex-shrink-0 mt-0.5">☁️</span>
               <p className="text-xs sm:text-sm font-bold text-slate-700 leading-relaxed">
-                Llegaron a la playa pero el cielo se cubrió de nubes grises y hace mucho viento. No se puede nadar en el mar por seguridad. ¿Qué haces con tu barquito?
+                Una actividad prevista cambia de último momento por factores externos y no hay certeza de cómo saldrá. ¿Cómo respondes?
               </p>
             </div>
 
@@ -189,10 +189,10 @@ export default function AdaptabilidadPage05() {
                 </span>
                 <div>
                   <p className="text-xs font-extrabold text-slate-800">
-                    Enojarse con el cielo y tirar arena con rabia
+                    Frustrarme por lo que no salió como esperaba y abandonar el intento
                   </p>
                   <p className="text-[10px] text-slate-500 font-medium">
-                    Llorar y pedir que el sol salga ya mismo sin disfrutar nada.
+                    La rigidez frente al cambio eleva el estrés y frena el aprendizaje.
                   </p>
                 </div>
               </div>
@@ -210,10 +210,10 @@ export default function AdaptabilidadPage05() {
                 </span>
                 <div>
                   <p className="text-xs font-black mb-1">
-                    Opción B (¡Sabiduría de Soltar y Fluir!)
+                    Opción B (¡Adaptabilidad y Resiliencia!)
                   </p>
                   <p className="text-xs font-semibold leading-snug text-white/95">
-                    Entender que no podemos mandar sobre las nubes, así que nos ponemos un abrigo y hacemos un concurso gigante de castillos de arena con conchitas.
+                    Aceptar lo que no depende de mí, regular mi emoción, reorganizar lo que sí puedo hacer y extraer un aprendizaje útil de la experiencia.
                   </p>
                 </div>
               </div>
@@ -231,10 +231,10 @@ export default function AdaptabilidadPage05() {
                 </span>
                 <div>
                   <p className="text-xs font-extrabold text-slate-800">
-                    Exigir entrar al agua aunque sea peligroso
+                    Forzar el plan anterior ignorando las nuevas condiciones
                   </p>
                   <p className="text-[10px] text-slate-500 font-medium">
-                    No escuchar a los socorristas ni a los adultos a cargo.
+                    Falta de flexibilidad conductual ante una situación cambiante.
                   </p>
                 </div>
               </div>
@@ -245,7 +245,7 @@ export default function AdaptabilidadPage05() {
                 ✓
               </span>
               <p className="text-[11px] font-extrabold text-emerald-900 leading-snug">
-                ¡Brillante elección! Cuando el mar está bravo, el juego en la arena nos espera con alegría.
+                ¡Excelente respuesta! Adaptarse fortalece la resiliencia mediante mentalidad de crecimiento y aprendizaje experiencial.
               </p>
             </div>
 
@@ -257,10 +257,10 @@ export default function AdaptabilidadPage05() {
                   </div>
                   <div>
                     <span className="text-[9px] font-black uppercase tracking-wider text-amber-200 block">
-                      LOGRO LEGENDARIO
+                      LOGRO DESTACADO
                     </span>
                     <h4 className="text-sm font-black tracking-wide">
-                      ¡TEMA 11 COMPLETADO!
+                      ¡TEMA 12 COMPLETADO!
                     </h4>
                   </div>
                 </div>
@@ -270,17 +270,17 @@ export default function AdaptabilidadPage05() {
               </div>
 
               <p className="text-[11px] text-white/95 font-medium leading-relaxed">
-                Has conquistado los 4 superpoderes de la adaptabilidad: El Bambú Flexible, El Plan B con Sonrisa, El Mapa de Curiosidad y Soltar y Fluir.
+                Has integrado las claves del tema: cambio e incertidumbre como fuente de estrés, tolerancia y percepción de control, estrategias de adaptación y relación con la resiliencia.
               </p>
 
               <div className="bg-white/15 border border-white/20 rounded-xl p-2.5 flex items-center gap-2.5">
                 <span className="text-base flex-shrink-0">🏆</span>
                 <div>
                   <p className="text-xs font-black text-white">
-                    Medalla Guardián de la Flexibilidad
+                    Medalla Guardián de la Adaptabilidad
                   </p>
                   <p className="text-[10px] text-white/85 font-medium">
-                    Insignia dorada lista para tu baúl de triunfos
+                    Insignia desbloqueada por integrar control y resiliencia
                   </p>
                 </div>
               </div>

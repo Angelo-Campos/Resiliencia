@@ -12,23 +12,23 @@ export default function AdaptabilidadPage02() {
     {
       id: 1,
       titulo: '1. Respiración',
-      subtitulo: 'De junco al sol',
+      subtitulo: 'Regulación emocional',
       icono: '🌬️',
-      tip: 'Inhala despacio como un tallo de bambú y suelta el aire suavemente con el viento.',
+      tip: 'Respirar con calma ayuda a bajar la tensión y manejar las emociones ante un cambio.',
     },
     {
       id: 2,
-      titulo: '2. Mecida suave',
-      subtitulo: 'Balanceo calmo',
-      icono: '〰️',
-      tip: '¡Mueve tu tronco a la izquierda y derecha sin despegar los pies! ¡Baila como el bambú!',
+      titulo: '2. Cambio de idea',
+      subtitulo: 'Reestructuración cognitiva',
+      icono: '💡',
+      tip: 'Cuestionar pensamientos negativos como «no podré» y buscar una idea más realista.',
     },
     {
       id: 3,
-      titulo: '3. Anclaje',
-      subtitulo: 'Pies firmes',
-      icono: '⚓',
-      tip: 'Siente tus pies bien plantados en el suelo mientras tu cuerpo se mece con calma.',
+      titulo: '3. Ajustar el plan',
+      subtitulo: 'Flexibilidad conductual',
+      icono: '🔄',
+      tip: 'Modificar la forma de actuar y probar otro camino cuando el plan inicial cambia.',
     },
   ];
 
@@ -60,11 +60,11 @@ export default function AdaptabilidadPage02() {
 
         <div className="mb-6">
           <h1 className="text-2xl sm:text-3xl font-black text-slate-800 tracking-tight mb-1">
-            11. Adaptabilidad frente a la incertidumbre —{' '}
-            <span className="text-[#4f46e5]">1. El Bambú Flexible</span>
+            12. Adaptabilidad frente a la incertidumbre —{' '}
+            <span className="text-[#4f46e5]">1. Cambio e Incertidumbre</span>
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-3xl leading-relaxed">
-            Aprende a respirar hondo y doblarte con suavidad cuando algo imprevisto cambia tus planes. ¡Los árboles flexibles bailan con la tormenta y nunca se quiebran!
+            Cuando ocurre un cambio repentino o no sabemos qué pasará, aparece la incertidumbre y puede generar estrés. Ajustar lo que pensamos, sentimos y hacemos ayuda a adaptarse mejor.
           </p>
         </div>
 
@@ -75,14 +75,14 @@ export default function AdaptabilidadPage02() {
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-2">
                     <span className="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center text-sm">
-                      🎋
+                      🧭
                     </span>
                     <div>
                       <span className="text-[9px] font-black text-slate-400 uppercase tracking-wider block">
-                        GIMNASIO DEL VIENTO
+                        FRENTE A LO INESPERADO
                       </span>
                       <h3 className="font-black text-sm text-slate-800">
-                        El Valle del Bambú Sabio
+                        El Tablero de Adaptación
                       </h3>
                     </div>
                   </div>
@@ -93,25 +93,25 @@ export default function AdaptabilidadPage02() {
 
                 <div className="w-full h-44 rounded-2xl bg-gradient-to-br from-emerald-100 via-sky-50 to-amber-100 border border-emerald-200/70 mb-4 relative overflow-hidden flex flex-col items-center justify-center p-4 shadow-inner">
                   <div className="flex items-end gap-3 text-4xl mb-2">
-                    <span className={posturaActivada ? 'rotate-6 transition-transform' : ''}>🎋</span>
-                    <span className={posturaActivada ? '-rotate-6 transition-transform' : ''}>🎋</span>
+                    <span className={posturaActivada ? 'rotate-6 transition-transform' : ''}>🌬️</span>
+                    <span className={posturaActivada ? '-rotate-6 transition-transform' : ''}>💡</span>
                     <span>🌤️</span>
-                    <span className={posturaActivada ? 'rotate-6 transition-transform' : ''}>🎋</span>
+                    <span className={posturaActivada ? 'rotate-6 transition-transform' : ''}>🔄</span>
                   </div>
                   <div className="bg-white/95 border border-slate-200/80 px-3.5 py-1.5 rounded-full shadow-2xs flex items-center gap-1.5">
                     <span className="text-xs text-emerald-600">🍃</span>
                     <span className="text-[11px] font-extrabold text-slate-700">
-                      El viento te invita a jugar
+                      Lo inesperado se enfrenta con calma y flexibilidad
                     </span>
                   </div>
                 </div>
 
                 <div className="flex items-center justify-between mb-2">
                   <span className="text-xs font-bold text-slate-600">
-                    Toca para probar una postura:
+                    Toca para probar una estrategia:
                   </span>
                   <span className="text-[10px] font-extrabold text-[#4f46e5]">
-                    1 postura seleccionada
+                    1 estrategia seleccionada
                   </span>
                 </div>
 
@@ -146,7 +146,7 @@ export default function AdaptabilidadPage02() {
                 </div>
 
                 <div className="bg-emerald-50/80 border border-emerald-200/80 rounded-2xl p-3 mb-3 flex items-center gap-2.5">
-                  <span className="text-sm flex-shrink-0">🎋</span>
+                  <span className="text-sm flex-shrink-0">💡</span>
                   <p className="text-xs font-extrabold text-slate-700 leading-snug">
                     {posturaActual.tip}
                   </p>
@@ -155,7 +155,7 @@ export default function AdaptabilidadPage02() {
                 <div className="bg-[#f4f1fc] border border-[#e3dbf7] rounded-2xl p-3 mb-4 flex items-start gap-2.5">
                   <span className="text-sm text-[#4f46e5] flex-shrink-0 mt-0.5">📍</span>
                   <p className="text-xs font-bold text-slate-700 leading-snug">
-                    El secreto del bambú: El viento es solo aire jugando; si te meces con él, descubres nuevas vistas divertidas.
+                    Clave del tema: El estrés suele crecer cuando no podemos anticipar lo que pasará o sentimos falta de control, pero podemos organizar respuestas y ajustar ideas.
                   </p>
                 </div>
               </div>
@@ -165,11 +165,11 @@ export default function AdaptabilidadPage02() {
                 onClick={() => setPosturaActivada(!posturaActivada)}
                 className="w-full bg-gradient-to-r from-[#fbbf24] to-[#f59e0b] hover:from-[#f59e0b] hover:to-[#d97706] text-slate-900 font-extrabold text-xs py-3 rounded-2xl shadow-2xs transition flex items-center justify-center gap-2 cursor-pointer"
               >
-                <span>🎋</span>
+                <span>🔄</span>
                 <span>
                   {posturaActivada
-                    ? '¡Postura de Bambú Flexible Activada!'
-                    : '¡Activar Mi Postura de Bambú Flexible!'}
+                    ? '¡Estrategia de Adaptación Activada!'
+                    : '¡Activar Mi Respuesta Flexible!'}
                 </span>
                 <span>✦</span>
               </button>
@@ -187,7 +187,7 @@ export default function AdaptabilidadPage02() {
                     DESAFÍO RÁPIDO
                   </span>
                   <h3 className="font-black text-sm text-slate-800">
-                    El Reto del Viento Sorpresa
+                    El Reto del Cambio Sorpresa
                   </h3>
                 </div>
               </div>
@@ -203,7 +203,7 @@ export default function AdaptabilidadPage02() {
                   Situación sorpresa:
                 </span>
                 <p className="text-xs sm:text-sm font-bold text-slate-700 leading-relaxed">
-                  Ibas a ir a los columpios del parque, pero de pronto empieza a llover muy fuerte y se cancela la salida. ¿Qué hace tu bambú flexible?
+                  Un plan o actividad cambia de repente y no tienes toda la información clara para saber cómo saldrá. ¿Cómo respondes?
                 </p>
               </div>
             </div>
@@ -223,7 +223,7 @@ export default function AdaptabilidadPage02() {
                 <div>
                   <span className="text-[10px] font-black text-slate-400 block">Opción A:</span>
                   <p className="text-xs font-bold text-slate-700">
-                    Enojarse y patear el suelo gritando: ¡El día está arruinado!
+                    Bloquearme pensando que todo saldrá mal y que no podré adaptarme.
                   </p>
                 </div>
               </div>
@@ -241,13 +241,13 @@ export default function AdaptabilidadPage02() {
                 </span>
                 <div>
                   <div className="flex flex-wrap items-center gap-1.5 mb-1">
-                    <span className="text-xs font-black">Opción B (¡Actitud Bambú!):</span>
+                    <span className="text-xs font-black">Opción B (¡Respuesta Adaptativa!):</span>
                     <span className="bg-emerald-700 text-white text-[9px] font-extrabold px-2 py-0.5 rounded-full">
                       ¡Correcto!
                     </span>
                   </div>
                   <p className="text-xs font-semibold leading-snug text-white/95">
-                    Respirar profundo, sonreír y decir: ¡El agua regará las flores, mientras tanto podemos bailar bajo el techo o leer cuentos!
+                    Respirar para calmarme, cambiar el pensamiento rígido por uno realista y reorganizar mis pasos para avanzar.
                   </p>
                 </div>
               </div>
@@ -266,7 +266,7 @@ export default function AdaptabilidadPage02() {
                 <div>
                   <span className="text-[10px] font-black text-slate-400 block">Opción C:</span>
                   <p className="text-xs font-bold text-slate-700">
-                    Sentarse triste en un rincón y no querer jugar a nada más.
+                    Rechazar el cambio y quedarme estancado sin buscar alternativas.
                   </p>
                 </div>
               </div>
@@ -281,7 +281,7 @@ export default function AdaptabilidadPage02() {
                   <span className="text-[9px] font-black text-[#4f46e5] uppercase tracking-wider block">
                     TROFEO OBTENIDO
                   </span>
-                  <p className="text-xs font-black text-slate-800">Bambú Elástico</p>
+                  <p className="text-xs font-black text-slate-800">Mente Flexible</p>
                 </div>
               </div>
               <span className="bg-amber-100 text-amber-900 text-[10px] font-black px-2.5 py-1 rounded-full">
@@ -298,7 +298,7 @@ export default function AdaptabilidadPage02() {
                   Consejo de Cerebrito:
                 </span>
                 <p className="text-xs font-bold text-slate-700 italic leading-snug">
-                  &quot;Cuando algo cambie de repente, di en voz alta: «¡Me adapto y busco lo divertido!»&quot;
+                  &quot;Tolerar la incertidumbre y organizar lo que sí depende de ti reduce el estrés frente a los cambios.&quot;
                 </p>
               </div>
             </div>

@@ -11,41 +11,40 @@ export default function TecnicasDeAfrontamientoPage05() {
   const estaciones = [
     {
       id: 1,
-      titulo: 'Respiración de burbuja lenta',
-      descripcion: 'Inhalar despacio 4 segundos, y soltar suave como flotando en una pompa.',
-      accion: 'Practicar calma →',
-      icono: '🫧',
+      titulo: 'Dormir bien y descansar',
+      descripcion: 'Descansar por la noche y tomar pausas cortas ayuda a reponer fuerzas y manejar mejor el estrés.',
+      accion: 'Recargar sueño →',
+      icono: '🌙',
       colorAccion: 'text-teal-700',
     },
     {
       id: 2,
-      titulo: 'Rincón de dibujo y música',
-      descripcion: 'Colorear con crayones suaves sin seguir líneas mientras oyes sonidos del bosque.',
-      accion: 'Soltar mente →',
-      icono: '🎨',
+      titulo: 'Risa y alegría diaria',
+      descripcion: 'Reír relaja el cuerpo, baja la tensión y mejora el ánimo frente a los días difíciles.',
+      accion: 'Soltar con risa →',
+      icono: '😄',
       colorAccion: 'text-amber-700',
     },
     {
       id: 3,
-      titulo: 'Vasito de agua y estrella',
-      descripcion: 'Beber un vasito fresco y estirar brazos y deditos al cielo abriéndote como estrella.',
+      titulo: 'Vasito de agua y respiro',
+      descripcion: 'Beber agua fresca y respirar despacio calma el cuerpo cuando sientes cansancio o prisa.',
       accion: 'Refrescar cuerpo →',
       icono: '💧',
       colorAccion: 'text-emerald-700',
     },
     {
       id: 4,
-      titulo: 'Siesta corta o abrazo peluche',
-      descripcion: 'Cerrar los ojos 5 minutos apretando suave a tu peluche guardián favorito.',
-      accion: 'Recargar abrazo →',
-      icono: '🧸',
+      titulo: 'Chistes, juegos y risas',
+      descripcion: 'Compartir una broma sana, un juego divertido o un abrazo alegre levanta el ánimo al instante.',
+      accion: 'Activar sonrisa →',
+      icono: '🤣',
       colorAccion: 'text-rose-700',
     },
   ];
 
   return (
     <div className="bg-[#f7f4ea] min-h-screen p-4 sm:p-6 flex flex-col justify-between items-center text-slate-800 font-sans select-none">
-
       <main className="w-full max-w-7xl bg-white rounded-[32px] p-6 sm:p-8 shadow-sm border border-slate-100 flex flex-col justify-between relative my-auto">
         <div className="flex items-center justify-between mb-6">
           <Link href={'/TAfrontamiento/page04'}>
@@ -67,13 +66,13 @@ export default function TecnicasDeAfrontamientoPage05() {
         <div className="mb-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div>
             <span className="text-xs font-extrabold text-slate-500 block mb-0.5">
-              Tema 10: Técnicas de afrontamiento
+              Tema 11: Técnicas de afrontamiento
             </span>
             <h1 className="text-2xl sm:text-3xl font-black text-slate-800 tracking-tight mb-1">
-              4. Recarga de Energía
+              4. Recarga de Energía y Risas
             </h1>
             <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-3xl leading-relaxed">
-              Los grandes héroes también necesitan descansar y tomar aire. Descansar no es rendirse; es cargar la batería para volver a sonreír y seguir explorando.
+              Dormir bien repone tus fuerzas y reír ayuda a relajar el cuerpo y bajar el estrés. ¡Descansar y reír también te dan energía para seguir!
             </p>
           </div>
 
@@ -89,21 +88,21 @@ export default function TecnicasDeAfrontamientoPage05() {
           <div className="lg:col-span-6 flex flex-col gap-4">
             <div className="bg-[#faf8f5] rounded-3xl p-4 border border-[#f0ece1] shadow-2xs flex flex-col sm:flex-row items-center gap-4">
               <div className="w-full sm:w-44 h-32 rounded-2xl bg-gradient-to-br from-indigo-100 via-purple-50 to-amber-100 border border-slate-200/70 relative overflow-hidden flex flex-col items-center justify-center p-2 flex-shrink-0">
-                <span className="text-4xl">🛌</span>
+                <span className="text-4xl">😄</span>
                 <span className="absolute top-2 left-2 bg-white/95 text-purple-700 text-[9px] font-black px-2.5 py-0.5 rounded-full shadow-2xs border border-purple-100">
-                  ✦ Rincón Calmo
+                  ✦ Sueño y Risa
                 </span>
               </div>
 
               <div>
                 <span className="text-[10px] font-extrabold text-emerald-700 flex items-center gap-1 mb-1">
-                  <span>🌬️</span> Inhala paz... exhala cansancio
+                  <span>🌬️</span> Descansa bien... y suelta una risa
                 </span>
                 <h3 className="font-black text-sm text-slate-800 mb-1">
-                  El Enchufe Mágico de Recarga
+                  El Enchufe Mágico de Descanso y Risa
                 </h3>
                 <p className="text-xs text-slate-600 font-medium leading-relaxed">
-                  Cuando tu corazón o tus piernitas se sientan pesadas, conecta tu cargador invisible. ¡Mira cómo sube tu energía!
+                  Cuando estás cansado o tenso, dormir bien y reír con ganas ayudan a recargar tu energía y mejorar tu ánimo.
                 </p>
               </div>
             </div>
@@ -115,8 +114,8 @@ export default function TecnicasDeAfrontamientoPage05() {
                     🔋
                   </div>
                   <div>
-                    <h3 className="text-xs font-black text-slate-800">Tu Nivel de Batería Emocional</h3>
-                    <p className="text-[10px] text-slate-500 font-medium">Cargando con hábitos felices...</p>
+                    <h3 className="text-xs font-black text-slate-800">Tu Nivel de Batería y Alegría</h3>
+                    <p className="text-[10px] text-slate-500 font-medium">Cargando con buen descanso y risas...</p>
                   </div>
                 </div>
                 <span className="text-xs font-black text-emerald-700">{bateria}% LLENA</span>
@@ -156,7 +155,7 @@ export default function TecnicasDeAfrontamientoPage05() {
 
             <div className="flex flex-col gap-3">
               <div className="flex items-center justify-between px-1">
-                <span className="text-xs font-black text-slate-800">4 Estaciones de Recarga Rápida</span>
+                <span className="text-xs font-black text-slate-800">4 Estaciones de Recarga y Risa</span>
                 <span className="text-[10px] font-bold text-[#6b21a8]">Toca para probar una</span>
               </div>
 
@@ -197,8 +196,8 @@ export default function TecnicasDeAfrontamientoPage05() {
                 onClick={() => setBateria(100)}
                 className="w-full bg-gradient-to-r from-[#fbbf24] to-[#f59e0b] hover:from-[#f59e0b] hover:to-[#d97706] text-slate-900 font-extrabold text-xs py-3 rounded-2xl shadow-2xs transition flex items-center justify-center gap-2 cursor-pointer"
               >
-                <span>⚡</span>
-                <span>🔋 ¡Cargar mi Batería Emocional al 100%!</span>
+                <span>😄</span>
+                <span>🔋 ¡Cargar mi Batería con Descanso y Risas!</span>
               </button>
             </div>
           </div>
@@ -214,7 +213,7 @@ export default function TecnicasDeAfrontamientoPage05() {
             </div>
 
             <h3 className="font-black text-base text-slate-800 -mt-2">
-              El Reto de la Batería
+              El Reto de la Batería y la Risa
             </h3>
 
             <div className="bg-[#f4f1fc] border border-[#e3dbf7] rounded-2xl p-3.5">
@@ -222,7 +221,7 @@ export default function TecnicasDeAfrontamientoPage05() {
                 <span>🎯</span> Situación:
               </span>
               <p className="text-xs sm:text-sm font-bold text-slate-700 leading-relaxed">
-                Has tenido un día largo en la escuela, con mucho ruido y tarea, y sientes ganas de llorar de la nada por puro cansancio. ¿Qué haces?
+                Has tenido un día largo y cansado, y sientes tensión o ganas de llorar por el agotamiento. ¿Qué haces?
               </p>
             </div>
 
@@ -240,7 +239,7 @@ export default function TecnicasDeAfrontamientoPage05() {
                 </span>
                 <div>
                   <p className="text-xs font-extrabold text-slate-800">
-                    Gritarle a mis hermanos para que todos estén tan molestos como yo.
+                    Gritarle a mis hermanos para descargar mi cansancio con ellos.
                   </p>
                   <p className="text-[10px] text-rose-600 font-semibold mt-0.5">
                     🪫 Gasta la poca batería que queda
@@ -264,14 +263,14 @@ export default function TecnicasDeAfrontamientoPage05() {
                 <div>
                   <div className="flex flex-wrap items-center gap-1.5 mb-1">
                     <span className="text-xs font-black text-slate-800">
-                      Pedir una pausa y recarga:
+                      Descansar y soltar una risa:
                     </span>
                     <span className="bg-emerald-200 text-emerald-950 text-[9px] font-black px-2 py-0.5 rounded-full">
-                      ✦ ¡Guardián de su Energía!
+                      ✦ ¡Guardián de Descanso y Risas!
                     </span>
                   </div>
                   <p className="text-xs text-slate-700 font-semibold italic">
-                    &quot;Necesito 10 minutos en mi rincón de calma con música suave para recargar mi pila&quot;.
+                    &quot;Descanso un momento, comparto un chiste o juego divertido y me preparo para dormir bien&quot;.
                   </p>
                 </div>
               </div>
@@ -303,7 +302,7 @@ export default function TecnicasDeAfrontamientoPage05() {
                 ✓
               </span>
               <p className="text-[11px] font-extrabold text-emerald-900 leading-snug">
-                ¡Exacto! Reconocer el cansancio y pedir espacio es un acto de valentía gigante.
+                ¡Exacto! Dormir bien y reír relajan tu cuerpo, bajan el estrés y recargan tu energía.
               </p>
             </div>
 
@@ -315,20 +314,20 @@ export default function TecnicasDeAfrontamientoPage05() {
                 <span className="text-[9px] font-black text-amber-800 uppercase tracking-wider block">
                   ⚡ RECOMPENSA DESBLOQUEADA
                 </span>
-                <p className="text-xs font-black text-slate-800">Maestro del Descanso Sabio</p>
+                <p className="text-xs font-black text-slate-800">Maestro del Descanso y la Risa</p>
                 <p className="text-[10px] font-bold text-amber-900">+25 Resili-Puntos ganados para tu cofre</p>
               </div>
             </div>
 
             <div className="bg-gradient-to-r from-[#4f46e5] via-[#6366f1] to-[#7c3aed] text-white rounded-2xl p-4 shadow-md relative overflow-hidden">
               <div className="flex items-center gap-1.5 text-[10px] font-black uppercase tracking-wider text-amber-200 mb-1">
-                <span>✪</span> ¡TEMA 10 COMPLETADO!
+                <span>✪</span> ¡TEMA 11 COMPLETADO!
               </div>
               <p className="text-xs font-black tracking-wide mb-1">
-                ✦ ¡HAS COMPLETADO LOS 4 PASOS!
+                ✦ ¡HAS COMPLETADO LOS 4 HÁBITOS!
               </p>
               <p className="text-[11px] text-white/95 font-medium leading-relaxed">
-                Ya dominas la Lupa, el Puente, las Palabras Mágicas y la Batería. ¡La puerta dorada al Medallero se ha abierto!
+                Ya exploraste Comer Bien, Moverse y Jugar, Tiempo Libre y Ocio, y Descanso y Risas. ¡La puerta dorada al Medallero se ha abierto!
               </p>
             </div>
           </div>

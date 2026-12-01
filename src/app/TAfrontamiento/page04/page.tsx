@@ -11,18 +11,18 @@ export default function TecnicasDeAfrontamientoPage04() {
   const diccionario = [
     {
       id: 1,
-      tormenta: '«¡Soy malo para esto!»',
-      magica: '«¡Estoy practicando y cada intento me hace mejor!»',
+      tormenta: '«¡Todo el día es trabajo y nada de recreo!»',
+      magica: '«¡Reservar un rato de ocio me ayuda a recargarme y cambiar de aire!»',
     },
     {
       id: 2,
-      tormenta: '«¡Es imposible!»',
-      magica: '«¡Solo necesito ir paso a pasito!»',
+      tormenta: '«¡Estoy pegado a la pantalla sin descansar!»',
+      magica: '«¡Disfrutar un pasatiempo o leer me da calma y alegría!»',
     },
     {
       id: 3,
-      tormenta: '«¡Me equivoqué, todo se arruinó!»',
-      magica: '«¡Los errores son las huellas del aprendizaje!»',
+      tormenta: '«¡Hacer algo solo por gusto es perder el tiempo!»',
+      magica: '«¡Compartir tiempo libre con familia o amigos es cuidar mi bienestar!»',
     },
   ];
 
@@ -36,10 +36,7 @@ export default function TecnicasDeAfrontamientoPage04() {
 
   return (
     <div className="bg-[#f7f4ea] min-h-screen p-4 sm:p-6 flex flex-col justify-between items-center text-slate-800 font-sans select-none">
-      
-
       <main className="w-full max-w-7xl bg-white rounded-[32px] p-6 sm:p-8 shadow-sm border border-slate-100 flex flex-col justify-between relative my-auto">
-        
         <div className="flex items-center justify-between mb-6">
           <Link href={'/TAfrontamiento/page03'}>
             <button className="w-9 h-9 bg-[#e4e7f5] hover:bg-[#d5daf0] text-[#3b4878] rounded-full flex items-center justify-center font-bold text-sm transition cursor-pointer">
@@ -60,52 +57,50 @@ export default function TecnicasDeAfrontamientoPage04() {
         <div className="bg-[#faf8f3] rounded-2xl p-4 sm:p-5 border border-[#ede5d4] mb-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
             <span className="text-[10px] font-black text-slate-400 uppercase tracking-wider block mb-0.5">
-              10. TÉCNICAS DE AFRONTAMIENTO
+              11. TÉCNICAS DE AFRONTAMIENTO
             </span>
             <h1 className="text-2xl sm:text-3xl font-black text-[#4f46e5] tracking-tight mb-1">
-              3. Palabras Mágicas
+              3. Tiempo Libre y Ocio
             </h1>
             <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-3xl leading-relaxed">
-              Lo que te dices por dentro tiene un poder gigante. Cambia el &quot;no puedo hacerlo&quot; por &quot;aún estoy aprendiendo&quot; y siente cómo tu fuerza interior se enciende.
+              Dedicar momentos a pasatiempos, juegos, lectura o salidas agradables ayuda a reducir el estrés y disfrutar de la vida con equilibrio.
             </p>
           </div>
 
           <div className="bg-emerald-50/90 border border-emerald-200 px-4 py-2.5 rounded-2xl flex items-center gap-2.5 flex-shrink-0 shadow-2xs">
             <div className="w-7 h-7 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs">
-              🪄
+              🎲
             </div>
             <div>
               <span className="block text-[11px] font-black text-emerald-900">
-                Frases Convertidas
+                Planes Activos
               </span>
               <span className="text-[11px] font-bold text-emerald-700">
-                {frasesTransformadas.length} de 3 Listas
+                {frasesTransformadas.length} de 3 Listos
               </span>
             </div>
           </div>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start mb-6">
-          
           <div className="lg:col-span-6 flex flex-col gap-4">
-            
             <div className="bg-[#fbfbfe] rounded-3xl p-4 border border-[#e8e6f5] shadow-2xs flex flex-col sm:flex-row items-center gap-4">
               <div className="w-full sm:w-40 h-32 rounded-2xl bg-gradient-to-br from-sky-100 via-amber-50 to-emerald-100 border border-slate-200/70 relative overflow-hidden flex flex-col items-center justify-center p-2 flex-shrink-0">
-                <span className="text-4xl">🪄</span>
+                <span className="text-4xl">🎨</span>
                 <span className="absolute bottom-2 left-2 bg-white/95 text-[#6b21a8] text-[9px] font-black px-2.5 py-0.5 rounded-full shadow-2xs border border-purple-100">
-                  ✦ Transformador
+                  ✦ Ocio Sano
                 </span>
               </div>
 
               <div>
                 <div className="flex items-center gap-1.5 text-[10px] font-extrabold text-slate-500 mb-1">
-                  <span>✨</span> El Callejón del Mago de Palabras
+                  <span>✨</span> El Rincón del Tiempo Libre
                 </div>
                 <h3 className="font-black text-sm text-slate-800 mb-1">
-                  El Secreto de la Varita Sabia
+                  El Secreto de Disfrutar el Momento
                 </h3>
                 <p className="text-xs text-slate-600 font-medium leading-relaxed">
-                  Tus pensamientos son como semillas: si las riegas con palabras amables, florecen flores fuertes y radiantes. ¡Toca cada tarjeta para transformarla con tu magia!
+                  Hacer lo que te gusta —como leer, armar rompecabezas, salir o compartir— te ayuda a soltar la tensión diaria. ¡Toca cada tarjeta para activar el plan!
                 </p>
               </div>
             </div>
@@ -114,7 +109,7 @@ export default function TecnicasDeAfrontamientoPage04() {
               <div className="flex items-center justify-between mb-1">
                 <div className="flex items-center gap-1.5">
                   <span className="text-sm text-[#4f46e5]">⇄</span>
-                  <h3 className="font-black text-sm text-slate-800">El Diccionario Mágico en Acción</h3>
+                  <h3 className="font-black text-sm text-slate-800">El Mapa de Ocio en Acción</h3>
                 </div>
                 <span className="text-[10px] font-bold text-slate-400">Pulsa para cambiar</span>
               </div>
@@ -129,7 +124,7 @@ export default function TecnicasDeAfrontamientoPage04() {
                   >
                     <div className="flex items-center justify-between mb-2">
                       <span className="text-[10px] font-black text-rose-500 flex items-center gap-1">
-                        <span>△</span> Pensamiento Tormenta
+                        <span>△</span> Rutina Pesada
                       </span>
                       <span className="text-[10px] font-extrabold text-[#4f46e5] flex items-center gap-1">
                         <span>⇄</span> Toca para cambiar
@@ -148,30 +143,29 @@ export default function TecnicasDeAfrontamientoPage04() {
                           ? 'bg-emerald-50/90 border-emerald-200 text-emerald-900'
                           : 'bg-slate-50 border-slate-200 text-slate-500'
                       }`}>
-                        <span className="text-emerald-600">🪄</span>
+                        <span className="text-emerald-600">🎲</span>
                         <span>{item.magica}</span>
                       </div>
                     </div>
                   </div>
                 );
               })}
+
               <button
                 onClick={() => setEncantamientoActivo(!encantamientoActivo)}
                 className="w-full mt-1 bg-gradient-to-r from-[#fbbf24] to-[#f59e0b] hover:from-[#f59e0b] hover:to-[#d97706] text-slate-900 font-extrabold text-xs py-3 rounded-2xl shadow-2xs transition flex items-center justify-center gap-2 cursor-pointer"
               >
                 <span>✨</span>
-                <span>{encantamientoActivo ? '¡Encantamiento de Palabras Mágicas Lanzado!' : '¡Lanzar Encantamiento de Palabras Mágicas!'}</span>
+                <span>{encantamientoActivo ? '¡Momento de Ocio Activado!' : '¡Activar Mi Momento de Ocio!'}</span>
                 <span>✦</span>
               </button>
             </div>
-
           </div>
 
           <div className="lg:col-span-6 bg-[#faf8f5] rounded-3xl p-5 border border-[#f0ece1] shadow-2xs flex flex-col gap-4">
-            
             <div className="flex items-center justify-between">
               <span className="text-[#6b21a8] font-black text-[10px] uppercase tracking-wider flex items-center gap-1">
-                <span>🪄</span> MISIÓN INTERACTIVA
+                <span>🎲</span> MISIÓN INTERACTIVA
               </span>
               <span className="bg-emerald-100 text-emerald-800 text-[10px] font-extrabold px-2.5 py-0.5 rounded-full">
                 +25 Puntos
@@ -179,7 +173,7 @@ export default function TecnicasDeAfrontamientoPage04() {
             </div>
 
             <h3 className="font-black text-base text-slate-800">
-              El Reto de la Varita de Pensamiento
+              El Reto del Tiempo Libre
             </h3>
 
             <div className="bg-white rounded-2xl p-3.5 border border-slate-200/80 shadow-2xs">
@@ -187,12 +181,11 @@ export default function TecnicasDeAfrontamientoPage04() {
                 <span>🎯</span> Situación:
               </span>
               <p className="text-xs sm:text-sm font-bold text-slate-700 leading-relaxed">
-                Estás aprendiendo a atarte los cordones de las zapatillas y se te sueltan por quinta vez. ¿Qué frase mágica activas?
+                Terminaste tus tareas y tienes un rato libre en la tarde. ¿Qué eliges para desconectar y disfrutar?
               </p>
             </div>
 
             <div className="flex flex-col gap-2.5">
-              
               <div
                 onClick={() => setOpcionMision('A')}
                 className={`p-3 rounded-2xl border transition cursor-pointer flex items-start gap-2.5 ${
@@ -206,10 +199,10 @@ export default function TecnicasDeAfrontamientoPage04() {
                 </span>
                 <div>
                   <p className="text-xs font-extrabold text-slate-800">
-                    «¡Nunca voy a aprender, mis manos son tontas!»
+                    «Quedarme horas pegado a la pantalla sin cambiar de actividad».
                   </p>
                   <p className="text-[10px] text-slate-500 font-medium">
-                    Palabra tormenta que desanima.
+                    No da un descanso variado ni renueva tanto el ánimo.
                   </p>
                 </div>
               </div>
@@ -229,13 +222,13 @@ export default function TecnicasDeAfrontamientoPage04() {
                 </span>
                 <div>
                   <p className="text-xs font-black text-slate-800 mb-1">
-                    «¡La práctica hace al maestro! Voy a intentarlo despacito una vez más».
+                    «Elegir un juego de mesa, leer un cuento, dibujar o compartir un paseo agradable».
                   </p>
                   <span className="inline-block bg-emerald-200 text-emerald-950 text-[9px] font-black px-2 py-0.5 rounded-full mb-1">
-                    ✦ ¡Mente Brillante!
+                    ✦ ¡Ocio que Recarga!
                   </span>
                   <p className="text-[10px] font-extrabold text-emerald-800">
-                    Activa tu valentía y calma tu mente.
+                    Baja el estrés y te ayuda a disfrutar con bienestar.
                   </p>
                 </div>
               </div>
@@ -253,14 +246,13 @@ export default function TecnicasDeAfrontamientoPage04() {
                 </span>
                 <div>
                   <p className="text-xs font-extrabold text-slate-800">
-                    «¡Que alguien me las ate siempre porque yo no sé!»
+                    «Aburrirme y quejarme de que no hay nada que hacer».
                   </p>
                   <p className="text-[10px] text-slate-500 font-medium">
-                    Te quita la oportunidad de ganar tu superpoder.
+                    Deja pasar un buen momento para disfrutar y relajarte.
                   </p>
                 </div>
               </div>
-
             </div>
 
             <div className="bg-[#f4f1fc] border border-[#e3dbf7] rounded-2xl p-3 flex items-center gap-3 shadow-2xs">
@@ -272,7 +264,7 @@ export default function TecnicasDeAfrontamientoPage04() {
                   ✦ Insignia Desbloqueada:
                 </span>
                 <p className="text-xs font-black text-slate-800">
-                  Mago del Diálogo Amable (+25 Resili-Puntos ganados)
+                  Explorador del Tiempo Libre (+25 Resili-Puntos ganados)
                 </p>
               </div>
             </div>
@@ -286,13 +278,11 @@ export default function TecnicasDeAfrontamientoPage04() {
                   Consejo de Tobi el Mapache:
                 </span>
                 <p className="text-xs font-bold text-slate-700 italic leading-snug">
-                  &quot;Trátate con el mismo cariño y paciencia con el que tratarías a tu mejor amigo cuando está triste.&quot;
+                  &quot;Tener pasatiempos, salir o compartir un momento agradable ayuda a soltar el estrés de cada día.&quot;
                 </p>
               </div>
             </div>
-
           </div>
-
         </div>
 
         <div className="pt-2 flex items-center justify-between border-t border-slate-100">
@@ -308,7 +298,6 @@ export default function TecnicasDeAfrontamientoPage04() {
             </button>
           </Link>
         </div>
-
       </main>
 
       <footer className="w-full max-w-7xl mt-4 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 font-semibold px-2">
@@ -317,7 +306,6 @@ export default function TecnicasDeAfrontamientoPage04() {
           ♡ Con amor para pequeños grandes exploradores
         </span>
       </footer>
-
     </div>
   );
 }

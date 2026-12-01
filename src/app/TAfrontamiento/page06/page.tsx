@@ -7,40 +7,40 @@ export default function TecnicasDeAfrontamientoPage06() {
   const superpoderes = [
     {
       id: '01',
-      titulo: 'La Lupa del Explorador',
+      titulo: 'Comer Bien',
       descripcion:
-        'Miro con calma qué me asusta o preocupa para entenderlo mejor. dissatisfaction',
-      icono: '🔍',
+        'Elijo alimentos nutritivos, frutas y verduras para cuidar mi cuerpo y tener buena energía.',
+      icono: '🥗',
       badgeEstilo: 'bg-purple-100 text-purple-800',
       bordeTarjeta: 'border-purple-200/80',
       iconoFondo: 'bg-purple-100 text-purple-700',
     },
     {
       id: '02',
-      titulo: 'El Puente de Confianza',
+      titulo: 'Moverse y Jugar',
       descripcion:
-        'Me acerco a alguien que me quiere para pedir un abrazo o consejo sincero.',
-      icono: '🛡️',
+        'Camino, corro, salto o juego para soltar tensiones y mejorar mi estado de ánimo.',
+      icono: '🏃',
       badgeEstilo: 'bg-indigo-100 text-indigo-800',
-      bordeTarjeta: 'border-indigo-200/80',
+      bordeTarjeta: 'border-amber-200/80',
       iconoFondo: 'bg-amber-100 text-amber-800',
     },
     {
       id: '03',
-      titulo: 'Palabras Mágicas',
+      titulo: 'Tiempo Libre y Ocio',
       descripcion:
-        "Me hablo bonito: cambio 'no puedo' por 'puedo aprender paso a pasito'.",
-      icono: '🪄',
+        'Disfruto pasatiempos, juegos y momentos agradables para relajarme y equilibrar mi día.',
+      icono: '🎲',
       badgeEstilo: 'bg-purple-100 text-purple-800',
       bordeTarjeta: 'border-purple-200/80',
       iconoFondo: 'bg-amber-100 text-amber-800',
     },
     {
       id: '04',
-      titulo: 'Recarga de Energía',
+      titulo: 'Descanso y Risas',
       descripcion:
-        'Descanso, juego o respiro para llenar de nuevo mi batería interior.',
-      icono: '🔋',
+        'Duermo bien y comparto risas para recargar mi batería y bajar el estrés.',
+      icono: '😄',
       badgeEstilo: 'bg-purple-100 text-purple-800',
       bordeTarjeta: 'border-emerald-200/80',
       iconoFondo: 'bg-emerald-100 text-emerald-700',
@@ -49,7 +49,6 @@ export default function TecnicasDeAfrontamientoPage06() {
 
   return (
     <div className="bg-[#f7f4ea] min-h-screen p-4 sm:p-6 flex flex-col justify-between items-center text-slate-800 font-sans select-none">
-
       <main className="w-full max-w-7xl bg-white rounded-[32px] p-6 sm:p-8 shadow-sm border border-slate-100 flex flex-col justify-between relative my-auto">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 mb-6 bg-[#faf8f5] p-3 rounded-2xl border border-slate-100">
           <div className="flex items-center gap-2 text-xs sm:text-sm font-extrabold text-slate-700">
@@ -71,9 +70,20 @@ export default function TecnicasDeAfrontamientoPage06() {
           </span>
         </div>
 
+        <div className="w-full flex justify-start mb-2">
+          <Link href={'/TAfrontamiento/page05'}>
+            <button
+              type="button"
+              className="w-8 h-8 rounded-full hover:bg-amber-50 text-amber-500 flex items-center justify-center font-black text-lg transition cursor-pointer"
+            >
+              ‹
+            </button>
+          </Link>
+        </div>
+
         <div className="flex flex-col items-center text-center my-2 relative">
           <div className="text-xs font-extrabold text-amber-800 bg-amber-100/90 px-4 py-1.5 rounded-full mb-5 shadow-2xs">
-            🧠 ¡Cerebrito salta de alegría por tu valentía y sabiduría emocional!
+            🧠 ¡Cerebrito salta de alegría por tus buenos hábitos y tu energía!
           </div>
 
           <div className="relative flex flex-col items-center mb-4">
@@ -101,12 +111,12 @@ export default function TecnicasDeAfrontamientoPage06() {
             </div>
 
             <span className="bg-[#dc2626] text-white text-[10px] font-black px-4 py-1 rounded-full uppercase tracking-wider mt-3 shadow-2xs">
-              ★ TEMA 10 • OFICIAL ★
+              ★ TEMA 11 • OFICIAL ★
             </span>
           </div>
 
           <div className="inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-800 border border-emerald-200 font-extrabold text-xs px-4 py-1.5 rounded-full mb-4 shadow-2xs">
-            <span>✓</span> GUARDIÁN DEL ESCUDO VALIENTE
+            <span>✓</span> GUARDIÁN DEL ESTILO SALUDABLE
           </div>
 
           <span className="text-amber-400 text-lg mb-1">👑</span>
@@ -116,17 +126,17 @@ export default function TecnicasDeAfrontamientoPage06() {
           <span className="text-amber-400 text-base mb-2">👑</span>
 
           <h2 className="text-base sm:text-lg font-extrabold text-[#6d28d9] mb-3">
-            Has desbloqueado la Medalla: &quot;Guardián del Escudo Valiente&quot;
+            Has desbloqueado la Medalla: &quot;Guardián del Estilo Saludable&quot;
           </h2>
 
           <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-2xl leading-relaxed mb-8">
-            ¡Increíble valentía! Ahora sabes mirar los problemas con tu lupa de detective, construir puentes de confianza con las personas que te cuidan, transformar pensamientos difíciles con palabras mágicas y recargar tu batería cuando necesitas un respiro.
+            ¡Increíble avance! Ahora sabes cuidar tu cuerpo y tu ánimo cada día comiendo bien, moviéndote y jugando, disfrutando tu tiempo libre y descansando y riendo para manejar el estrés.
           </p>
 
           <div className="w-full mb-8 text-left">
             <div className="flex items-center justify-between mb-3 px-1">
               <h3 className="text-xs sm:text-sm font-black text-slate-800 flex items-center gap-1.5">
-                <span>🏆</span> Superpoderes Conquistados
+                <span>🏆</span> Hábitos Conquistados
               </h3>
               <span className="bg-emerald-100 text-emerald-800 text-[10px] font-black px-3 py-0.5 rounded-full">
                 4 de 4 Activos
@@ -184,7 +194,7 @@ export default function TecnicasDeAfrontamientoPage06() {
                 type="button"
                 className="bg-[#ede4fc] hover:bg-[#e2d5fc] text-[#4f46e5] font-extrabold text-sm px-7 py-3.5 rounded-full shadow-2xs transition flex items-center gap-2 cursor-pointer"
               >
-                <span>🔄</span> Repasar Tema 07
+                <span>🔄</span> Repasar Tema 11
               </button>
             </Link>
           </div>

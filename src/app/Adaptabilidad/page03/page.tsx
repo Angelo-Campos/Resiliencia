@@ -11,35 +11,35 @@ export default function AdaptabilidadPage03() {
   const formulas = [
     {
       id: 1,
-      titulo: 'FÓRMULA 1',
-      situacion: 'Si se acaba la plastilina roja...',
-      planB: '¡Mezclamos amarillo y azul para inventar un nuevo color!',
-      icono: '🎨',
+      titulo: 'ESTRATEGIA 1',
+      situacion: 'Reestructuración cognitiva',
+      planB: 'Cambiar pensamientos rígidos o negativos por ideas más realistas y constructivas.',
+      icono: '💡',
       accionIcono: '✨',
     },
     {
       id: 2,
-      titulo: 'FÓRMULA 2',
-      situacion: 'Si mi amigo no puede jugar hoy...',
-      planB: '¡Dibujo una tarjeta sorpresa para dársela mañana!',
-      icono: '💌',
-      accionIcono: '🎨',
-    },
-    {
-      id: 3,
-      titulo: 'FÓRMULA 3',
-      situacion: 'Si el juego de mesa se perdió...',
-      planB: '¡Inventamos nuestras propias reglas con tapitas y dados!',
-      icono: '🎲',
+      titulo: 'ESTRATEGIA 2',
+      situacion: 'Flexibilidad conductual',
+      planB: 'Ajustar acciones, reorganizar tareas y probar alternativas cuando cambia el entorno.',
+      icono: '🔄',
       accionIcono: '🧩',
     },
     {
+      id: 3,
+      titulo: 'ESTRATEGIA 3',
+      situacion: 'Regulación emocional',
+      planB: 'Reconocer y gestionar emociones mediante pausas breves o respiración consciente.',
+      icono: '🌬️',
+      accionIcono: '🌿',
+    },
+    {
       id: 4,
-      titulo: 'FÓRMULA 4',
-      situacion: 'Si no hay helado de fresa...',
-      planB: '¡Pruebo el de vainilla con chispitas misteriosas!',
-      icono: '🍨',
-      accionIcono: '‹',
+      titulo: 'ESTRATEGIA 4',
+      situacion: 'Pensamiento orientado a soluciones',
+      planB: 'Enfocarse en opciones viables y pasos concretos en lugar de quedarse en el problema.',
+      icono: '🎯',
+      accionIcono: '🧭',
     },
   ];
 
@@ -69,11 +69,11 @@ export default function AdaptabilidadPage03() {
 
         <div className="mb-6">
           <h1 className="text-2xl sm:text-3xl font-black text-slate-800 tracking-tight mb-1">
-            11. Adaptabilidad frente a la incertidumbre —{' '}
-            <span className="text-[#4f46e5]">2. El Plan B con Sonrisa</span>
+            12. Adaptabilidad frente a la incertidumbre —{' '}
+            <span className="text-[#4f46e5]">2. Estrategias de Adaptación</span>
           </h1>
           <p className="text-xs sm:text-sm text-slate-600 font-medium max-w-3xl leading-relaxed">
-            Si el Plan A tiene una piedra en el camino, ¡no te preocupes! El abecedario tiene muchas letras más. Inventar un Plan B es como un juego de ingenio.
+            Frente a lo inesperado, combinar reestructuración cognitiva, flexibilidad conductual, regulación emocional y pensamiento orientado a soluciones ayuda a responder con eficacia.
           </p>
         </div>
 
@@ -82,15 +82,15 @@ export default function AdaptabilidadPage03() {
             <div>
               <div className="w-full h-52 rounded-2xl bg-gradient-to-br from-amber-100 via-orange-50 to-indigo-100 border border-amber-200/70 mb-4 relative overflow-hidden flex flex-col items-center justify-center p-4 shadow-inner">
                 <div className="flex items-center gap-3 text-5xl mb-2">
-                  <span>⛺</span>
-                  <span>👧</span>
-                  <span>👦</span>
-                  <span>🦊</span>
+                  <span>💡</span>
+                  <span>🔄</span>
+                  <span>🌬️</span>
+                  <span>🎯</span>
                 </div>
                 <div className="bg-white/95 border border-slate-200/80 px-3.5 py-1.5 rounded-full shadow-2xs flex items-center gap-1.5">
-                  <span className="text-xs text-amber-600">⛺</span>
+                  <span className="text-xs text-amber-600">🧭</span>
                   <span className="text-[11px] font-extrabold text-slate-700">
-                    ¡Llovió afuera, inventamos un campamento dentro!
+                    Ajustar ideas, conductas y emociones ante lo inesperado
                   </span>
                 </div>
               </div>
@@ -99,11 +99,11 @@ export default function AdaptabilidadPage03() {
                 <div className="flex items-center gap-2">
                   <span className="text-sm text-amber-500">△</span>
                   <h3 className="font-black text-sm text-slate-800">
-                    Las 4 Fórmulas Mágicas para inventar un Plan B
+                    Las 4 Estrategias Clave de Adaptación
                   </h3>
                 </div>
                 <span className="bg-[#ede4fc] text-[#6b21a8] text-[10px] font-extrabold px-2.5 py-0.5 rounded-full">
-                  4 Ejemplos
+                  4 Estrategias
                 </span>
               </div>
 
@@ -151,8 +151,8 @@ export default function AdaptabilidadPage03() {
               <span>💡</span>
               <span>
                 {bombillaEncendida
-                  ? '¡Bombilla de los Planes B Encendida!'
-                  : '¡Encender la Bombilla de los Planes B!'}
+                  ? '¡Estrategias de Adaptación Activadas!'
+                  : '¡Activar Enfoque Orientado a Soluciones!'}
               </span>
             </button>
           </div>
@@ -168,7 +168,7 @@ export default function AdaptabilidadPage03() {
                     TOMA DE DECISIONES
                   </span>
                   <h3 className="font-black text-sm text-slate-800">
-                    El Reto de la Merienda Olvidada
+                    El Reto del Cambio de Plazo
                   </h3>
                 </div>
               </div>
@@ -178,9 +178,9 @@ export default function AdaptabilidadPage03() {
             </div>
 
             <div className="bg-[#f4f1fc] border border-[#e3dbf7] rounded-2xl p-3.5 flex items-start gap-2.5">
-              <span className="text-sm text-[#4f46e5] flex-shrink-0 mt-0.5">🎒</span>
+              <span className="text-sm text-[#4f46e5] flex-shrink-0 mt-0.5">📌</span>
               <p className="text-xs sm:text-sm font-bold text-slate-700 leading-relaxed">
-                Llegaste al cole y tu merienda favorita no está en la mochila: mamá empacó manzana en vez de galletas. ¿Qué hace tu Plan B?
+                Un proyecto o entrega se adelanta antes de lo previsto y sientes frustración inicial por el cambio. ¿Cómo aplicas las estrategias de adaptación?
               </p>
             </div>
 
@@ -197,7 +197,7 @@ export default function AdaptabilidadPage03() {
                   A
                 </span>
                 <p className="text-xs font-bold text-slate-700">
-                  Llorar y no comer nada en todo el recreo.
+                  Quedarme molesto pensando que no es posible cumplir y frenar el avance.
                 </p>
               </div>
 
@@ -214,14 +214,14 @@ export default function AdaptabilidadPage03() {
                 </span>
                 <div>
                   <div className="flex items-center gap-1.5 mb-1">
-                    <span className="text-xs font-black">¡Plan B Brillante!</span>
+                    <span className="text-xs font-black">¡Estrategia Adaptativa!</span>
                     <span className="text-xs">◎</span>
                   </div>
                   <p className="text-xs font-semibold leading-snug text-white/95 mb-1.5">
-                    Saborear la manzana crujiente imaginando que es fruta mágica que me da supervelocidad para jugar en el patio.
+                    Reinterpretar el adelanto como una oportunidad para organizarme mejor, respirar para bajar la tensión, priorizar tareas y coordinar el plan.
                   </p>
                   <p className="text-[11px] font-extrabold text-emerald-100">
-                    ¡Excelente elección! Llenaste tu cuerpo de energía y tu mente de diversión.
+                    ¡Excelente elección! Combinas pensamiento realista, regulación emocional y flexibilidad conductual.
                   </p>
                 </div>
               </div>
@@ -238,7 +238,7 @@ export default function AdaptabilidadPage03() {
                   C
                 </span>
                 <p className="text-xs font-bold text-slate-700">
-                  Enojarse con mamá por la tarde.
+                  Actuar sin ordenar prioridades ni calmar la tensión del momento.
                 </p>
               </div>
             </div>
@@ -251,7 +251,7 @@ export default function AdaptabilidadPage03() {
                 <span className="text-[9px] font-black text-amber-800 uppercase tracking-wider block">
                   MEDALLA DESBLOQUEADA
                 </span>
-                <p className="text-xs font-black text-slate-800">Arquitecto del Plan B</p>
+                <p className="text-xs font-black text-slate-800">Estratega del Cambio</p>
                 <p className="text-[10px] font-bold text-amber-900">+25 Resili-Puntos Añadidos al Cofre</p>
               </div>
             </div>
@@ -265,7 +265,7 @@ export default function AdaptabilidadPage03() {
                   Consejo de Tobi el Mapache:
                 </span>
                 <p className="text-xs font-bold text-slate-700 italic leading-snug">
-                  &quot;El Plan B muchas veces termina siendo más divertido que el Plan A&quot;.
+                  &quot;Cambiar la interpretación, ajustar la conducta y regular las emociones facilita tomar mejores decisiones&quot;.
                 </p>
               </div>
             </div>
